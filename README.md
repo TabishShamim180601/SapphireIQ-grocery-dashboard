@@ -1,1 +1,3 @@
-# SapphireIQ-grocery-dashboard
+Recommendations and insights:
+
+The Supermart Grocery Sales Dashboard reveals total sales of 14.96 million and a profit of 3.75 million, with a profit margin of 25.05%. Sales increased by 67.28% between 2015 and 2018, with November and December among the highest-performing months. Eggs, Meat & Fish generated the highest sales, while Snacks contributed the highest profit. Health Drinks and Soft Drinks were the leading sub-categories. The West region dominated sales and profitability, while Kanyakumari recorded the highest city-wise sales. Discounts showed negligible correlation with profit. Management should focus on improving low-profit margins, optimizing discount strategies and strengthening high-performing products and regions to sustain business growth.
