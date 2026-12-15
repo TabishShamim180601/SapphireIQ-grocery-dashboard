@@ -1,3 +1,7 @@
-Recommendations and insights:
+Insights and recommendations:
 
-The Supermart Grocery Sales Dashboard reveals total sales of 14.96 million and a profit of 3.75 million, with a profit margin of 25.05%. Sales increased by 67.28% between 2015 and 2018, with November and December among the highest-performing months. Eggs, Meat & Fish generated the highest sales, while Snacks contributed the highest profit. Health Drinks and Soft Drinks were the leading sub-categories. The West region dominated sales and profitability, while Kanyakumari recorded the highest city-wise sales. Discounts showed negligible correlation with profit. Management should focus on improving low-profit margins, optimizing discount strategies and strengthening high-performing products and regions to sustain business growth.
+- Overall performance: Supermart generated 14.96 million in sales and 3.75 million in profit, achieving a 25.05% profit margin across 9,994 orders.
+- Sales growth: Sales increased by approximately 67% between 2015 and 2018, with November recording the highest combined monthly sales.
+- Product performance: Eggs, Meat & Fish generated the highest sales, while Snacks delivered the highest profit. Health Drinks was the best-selling subcategory.
+- Discount analysis: The average discount was 22.68%, with almost no linear relationship between discounts and profit per order.
+- Geographical performance: The West region contributed the highest sales and profit, while Kanyakumari led city-level sales but recorded a below-average profit margin.
