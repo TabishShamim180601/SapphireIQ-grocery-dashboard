@@ -8,13 +8,13 @@ The dashboard is prepared from Supermarket sales data by Ram for the management 
 The source file, Supermart Grocery Sales - Retail Analytics Dataset(1).csv, contains 9,994 data rows and 11 columns. Each row represents one order placed between 3 January 2015 and 30 December 2018. The GroceryOrders table on the Orders sheet contains 13 columns after the addition of Year and Month.
 
 3. Data preparation
-All 11 source columns were complete, and each of the 9,994 orders had a unique ID. There were no duplicate rows or missing values to address. After date conversion, every record matched the workbook.
+ - All 11 source columns were complete, and each of the 9,994 orders had a unique ID. There were no duplicate rows or missing values to address. After date conversion, every record matched the workbook.
 
-Excel stored Order ID, Customer Name, Category, Sub Category, City, Region and State as text. Sales contained whole numbers, while Profit and Discount contained decimals. For example, a discount of 0.12 represented 12%.
+ - Excel stored Order ID, Customer Name, Category, Sub Category, City, Region and State as text. Sales contained whole numbers, while Profit and Discount contained decimals. For example, a discount of 0.12 represented 12%.
 
-The workbook read dates in month-day-year order, whether the separator was a slash or a hyphen. For example, Excel stored 11-08-2017 as 8 November 2017 in the Order Date column.
+ - The workbook read dates in month-day-year order, whether the separator was a slash or a hyphen. For example, Excel stored 11-08-2017 as 8 November 2017 in the Order Date column.
 
-The Year and Month columns contained values derived from Order Date. The first row could be reproduced with ="FY "&YEAR(G6) and =MONTH(G6), respectively. The FY label referred to the calendar year.
+ - The Year and Month columns contained values derived from Order Date. The first row could be reproduced with ="FY "&YEAR(G6) and =MONTH(G6), respectively. The FY label referred to the calendar year.
 
 4. KPI definitions
 Row 8 of Dashboard contained the following formulas. The seven category rows used SUMIFS to calculate sales and profit for the selected year and region. The sales and profit cards summed the corresponding category totals. Each order carried equal weight in the average discount.
