@@ -29,6 +29,7 @@ Student: Tabish Shamim | Tools used: Excel
  - The wildcard * matched every text value when a dropdown was set to All. When a selection returned no orders, the dashboard displayed No orders and returned n.a. for undefined averages and ratios.
 
 5. Dashboard preview
+<img width="787" height="613" alt="dashboard" src="https://github.com/user-attachments/assets/f96bcf39-af37-4ca2-bf0b-4b899cf96472" />
 
 6. Key findings
  - Sales grew every year. Sales rose from 2,975,599 in 2015 to 4,977,512 in 2018. The largest annual increase was 28.55% from 2017 to 2018.
