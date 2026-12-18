@@ -2,10 +2,10 @@ Grocery sales dashboard
 Student: Tabish Shamim | Tools used: Excel
 
 1. Project overview
-The dashboard is prepared from Supermarket sales data by Ram for the management team.
+ - The dashboard is prepared from Supermarket sales data by Ram for the management team.
 
 2. Dataset
-The source file, Supermart Grocery Sales - Retail Analytics Dataset(1).csv, contains 9,994 data rows and 11 columns. Each row represents one order placed between 3 January 2015 and 30 December 2018. The GroceryOrders table on the Orders sheet contains 13 columns after the addition of Year and Month.
+ - The source file, Supermart Grocery Sales - Retail Analytics Dataset(1).csv, contains 9,994 data rows and 11 columns. Each row represents one order placed between 3 January 2015 and 30 December 2018. The GroceryOrders table on the Orders sheet contains 13 columns after the addition of Year and Month.
 
 3. Data preparation
  - All 11 source columns were complete, and each of the 9,994 orders had a unique ID. There were no duplicate rows or missing values to address. After date conversion, every record matched the workbook.
@@ -17,16 +17,16 @@ The source file, Supermart Grocery Sales - Retail Analytics Dataset(1).csv, cont
  - The Year and Month columns contained values derived from Order Date. The first row could be reproduced with ="FY "&YEAR(G6) and =MONTH(G6), respectively. The FY label referred to the calendar year.
 
 4. KPI definitions
-Row 8 of Dashboard contained the following formulas. The seven category rows used SUMIFS to calculate sales and profit for the selected year and region. The sales and profit cards summed the corresponding category totals. Each order carried equal weight in the average discount.
+ - Row 8 of Dashboard contained the following formulas. The seven category rows used SUMIFS to calculate sales and profit for the selected year and region. The sales and profit cards summed the corresponding category totals. Each order carried equal weight in the average discount.
 
-Sales=SUM(C22:C28)
-Profit=SUM(D22:D28)
-Profit margin"=IFERROR(C8/B8,""n.a."")"
-Orders"=COUNTIFS(Orders!$M$6:$M$9999,IF(Dashboard!$C$5=""All"",""*"",Dashboard!$C$5),Orders!$H$6:$H$9999,IF(Dashboard!$E$5=""All"",""*"",Dashboard!$E$5))"
-Average discount"=IFERROR(AVERAGEIFS(Orders!$J$6:$J$9999,Orders!$M$6:$M$9999,IF(Dashboard!$C$5=""All"",""*"",Dashboard!$C$5),Orders!$H$6:$H$9999,IF(Dashboard!$E$5=""All"",""*"",Dashboard!$E$5)),""n.a."")"
-Sales per order	"=IFERROR(B8/E8,""n.a."")"
-Profit per order	"=IFERROR(C8/E8,""n.a."")"
-The wildcard * matched every text value when a dropdown was set to All. When a selection returned no orders, the dashboard displayed No orders and returned n.a. for undefined averages and ratios.
+ - Sales=SUM(C22:C28)
+ - Profit=SUM(D22:D28)
+ - Profit margin"=IFERROR(C8/B8,""n.a."")"
+ - Orders"=COUNTIFS(Orders!$M$6:$M$9999,IF(Dashboard!$C$5=""All"",""*"",Dashboard!$C$5),Orders!$H$6:$H$9999,IF(Dashboard!$E$5=""All"",""*"",Dashboard!$E$5))"
+ - Average discount"=IFERROR(AVERAGEIFS(Orders!$J$6:$J$9999,Orders!$M$6:$M$9999,IF(Dashboard!$C$5=""All"",""*"",Dashboard!$C$5),Orders!$H$6:$H$9999,IF(Dashboard!$E$5=""All"",""*"",Dashboard!$E$5)),""n.a."")"
+ - Sales per order	"=IFERROR(B8/E8,""n.a."")"
+ - Profit per order	"=IFERROR(C8/E8,""n.a."")"
+ - The wildcard * matched every text value when a dropdown was set to All. When a selection returned no orders, the dashboard displayed No orders and returned n.a. for undefined averages and ratios.
 
 5. Dashboard preview
 
@@ -53,6 +53,6 @@ The wildcard * matched every text value when a dropdown was set to All. When a s
 
  - Subcategory was the most detailed product classification available. The dataset lacked individual product IDs, quantities and inventory levels.
 
-The historical data could not establish whether discounts caused changes in profit or reliably predict demand beyond the reporting period.
+ - The historical data could not establish whether discounts caused changes in profit or reliably predict demand beyond the reporting period.
 
-The KPI formulas referenced fixed ranges ending at row 9,999. Adding orders beyond that row required extending the formula ranges and filling in Year and Month. Adding a new year also required updating the year dropdown and trend ranges.
+ - The KPI formulas referenced fixed ranges ending at row 9,999. Adding orders beyond that row required extending the formula ranges and filling in Year and Month. Adding a new year also required updating the year dropdown and trend ranges.
