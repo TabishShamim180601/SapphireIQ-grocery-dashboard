@@ -31,27 +31,27 @@ The wildcard * matched every text value when a dropdown was set to All. When a s
 5. Dashboard preview
 
 6. Key findings
-Sales grew every year. Sales rose from 2,975,599 in 2015 to 4,977,512 in 2018. The largest annual increase was 28.55% from 2017 to 2018.
+ - Sales grew every year. Sales rose from 2,975,599 in 2015 to 4,977,512 in 2018. The largest annual increase was 28.55% from 2017 to 2018.
 
-West led sales. The region’s 3,203 orders generated 4,798,743, or 32.08% of total sales. East ranked second at 4,248,368.
+ - West led sales. The region’s 3,203 orders generated 4,798,743, or 32.08% of total sales. East ranked second at 4,248,368.
 
-Discount and profit per order had almost no linear relationship. Across all 9,994 orders, the Pearson correlation was approximately 0.00002.
+ - Discount and profit per order had almost no linear relationship. Across all 9,994 orders, the Pearson correlation was approximately 0.00002.
 7. Recommendations
-The analysis recommended a replenishment review in West because the region accounted for nearly one-third of total sales. The proposed review involved selecting West in the Region dropdown, identifying the leading subcategories and checking stockouts and supplier lead times before adjusting reorder levels.
+ - The analysis recommended a replenishment review in West because the region accounted for nearly one-third of total sales. The proposed review involved selecting West in the Region dropdown, identifying the leading subcategories and checking stockouts and supplier lead times before adjusting reorder levels.
 
-The analysis recommended testing discount changes before expanding promotions. The near-zero correlation provided little evidence that deeper discounts consistently improved profit per order. The proposed test compared two discount levels on similar products over the same period, with a control group as the baseline for order volume and total profit.
+ - The analysis recommended testing discount changes before expanding promotions. The near-zero correlation provided little evidence that deeper discounts consistently improved profit per order. The proposed test compared two discount levels on similar products over the same period, with a control group as the baseline for order volume and total profit.
 
 8. How to use the dashboard
-The Dashboard sheet provided two single-select dropdowns and no slicers. Year (C5) offered FY 2015 through FY 2018, while Region (E5) offered West, East, Central, South and North. Selecting All in either dropdown included every value for that field. Selecting All in both dropdowns reset the dashboard.
+ - The Dashboard sheet provided two single-select dropdowns and no slicers. Year (C5) offered FY 2015 through FY 2018, while Region (E5) offered West, East, Central, South and North. Selecting All in either dropdown included every value for that field. Selecting All in both dropdowns reset the dashboard.
 
-Both filters updated the KPI cards, category totals, monthly sales, top five cities and subcategories, and discount bands. When Year was set to All, each monthly total combined sales for the same month across all four years. The Rankings sheet listed all cities and subcategories, while Trends compared performance over time and across discount bands.
+ - Both filters updated the KPI cards, category totals, monthly sales, top five cities and subcategories, and discount bands. When Year was set to All, each monthly total combined sales for the same month across all four years. The Rankings sheet listed all cities and subcategories, while Trends compared performance over time and across discount bands.
 
-The annual sales and growth view showed all four years for the selected region. The regional comparison showed all regions for the selected year. The correlation between discount and profit per order used the full dataset regardless of either selection.
+ - The annual sales and growth view showed all four years for the selected region. The regional comparison showed all regions for the selected year. The correlation between discount and profit per order used the full dataset regardless of either selection.
 
 9. Limitations
-The dataset covered only Tamil Nadu. North recorded just one order, which limited regional comparisons. Some cities appeared in multiple regions, so the analysis treated Region as an order label rather than a unique geographic assignment.
+ - The dataset covered only Tamil Nadu. North recorded just one order, which limited regional comparisons. Some cities appeared in multiple regions, so the analysis treated Region as an order label rather than a unique geographic assignment.
 
-Subcategory was the most detailed product classification available. The dataset lacked individual product IDs, quantities and inventory levels.
+ - Subcategory was the most detailed product classification available. The dataset lacked individual product IDs, quantities and inventory levels.
 
 The historical data could not establish whether discounts caused changes in profit or reliably predict demand beyond the reporting period.
 
