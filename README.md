@@ -17,8 +17,6 @@ Student: Tabish Shamim | Tools used: Excel
  - The Year and Month columns contained values derived from Order Date. The first row could be reproduced with ="FY "&YEAR(G6) and =MONTH(G6), respectively. The FY label referred to the calendar year.
 
 4. KPI definitions
- - Row 8 of Dashboard contained the following formulas. The seven category rows used SUMIFS to calculate sales and profit for the selected year and region. The sales and profit cards summed the corresponding category totals. Each order carried equal weight in the average discount.
-
  - Sales=SUM(C22:C28)
  - Profit=SUM(D22:D28)
  - Profit margin"=IFERROR(C8/B8,""n.a."")"
