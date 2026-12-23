@@ -20,11 +20,8 @@ Student: Tabish Shamim | Tools used: Excel
  - Sales=SUM(C22:C28)
  - Profit=SUM(D22:D28)
  - Profit margin"=IFERROR(C8/B8,""n.a."")"
- - Orders"=COUNTIFS(Orders!$M$6:$M$9999,IF(Dashboard!$C$5=""All"",""*"",Dashboard!$C$5),Orders!$H$6:$H$9999,IF(Dashboard!$E$5=""All"",""*"",Dashboard!$E$5))"
- - Average discount"=IFERROR(AVERAGEIFS(Orders!$J$6:$J$9999,Orders!$M$6:$M$9999,IF(Dashboard!$C$5=""All"",""*"",Dashboard!$C$5),Orders!$H$6:$H$9999,IF(Dashboard!$E$5=""All"",""*"",Dashboard!$E$5)),""n.a."")"
  - Sales per order	"=IFERROR(B8/E8,""n.a."")"
  - Profit per order	"=IFERROR(C8/E8,""n.a."")"
- - The wildcard * matched every text value when a dropdown was set to All. When a selection returned no orders, the dashboard displayed No orders and returned n.a. for undefined averages and ratios.
 
 5. Dashboard preview
 <img width="787" height="613" alt="dashboard" src="https://github.com/user-attachments/assets/f96bcf39-af37-4ca2-bf0b-4b899cf96472" />
